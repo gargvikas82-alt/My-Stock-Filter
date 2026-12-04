@@ -2,42 +2,42 @@ Stock,Reason
 360ONE,MA alignment failed (50>150>200)
 3MINDIA,Not above 150MA/200MA
 AADHARHFC,Not above 150MA/200MA
-AARTIDRUGS,Too extended above 50MA (12.1%)
+AARTIDRUGS,Too extended above 50MA (10.4%)
 AARTIIND,Not above 150MA/200MA
-AARTIPHARM,Too extended above 50MA (11.6%)
+AARTIPHARM,Too extended above 50MA (19.0%)
 AAVAS,Not above 150MA/200MA
 ABB,MA alignment failed (50>150>200)
 ABBOTINDIA,200MA not trending up
 ABCAPITAL,No fresh 50MA crossover in last 10 days
-ABDL,Too extended above 50MA (20.2%)
+ABDL,Too extended above 50MA (18.0%)
 ABFRL,Not above 150MA/200MA
 ABLBL,Not above 150MA/200MA
 ABREL,MA alignment failed (50>150>200)
 ABSLAMC,Not above 150MA/200MA
 ACC,Not above 150MA/200MA
-ACE,Too extended above 50MA (13.8%)
+ACE,Too extended above 50MA (12.2%)
 ACI,Not above 150MA/200MA
 ACMESOLAR,No confirmed retest yet
-ACUTAAS,Too extended above 50MA (15.5%)
+ACUTAAS,Too extended above 50MA (15.8%)
 ADANIENSOL,Not above 150MA/200MA
 ADANIENT,Not above 150MA/200MA
 ADANIGREEN,Not above 150MA/200MA
 ADANIPORTS,No fresh 50MA crossover in last 10 days
 ADANIPOWER,Not above 150MA/200MA
 ADVENZYMES,Not above 150MA/200MA
-AEGISLOG,No confirmed retest yet
-AEGISVOPAK,Too extended above 50MA (10.4%)
-AEQUS,Insufficient history (241 rows)
-AETHER,Too extended above 50MA (16.5%)
+AEGISLOG,Too extended above 50MA (8.6%)
+AEGISVOPAK,Too extended above 50MA (9.9%)
+AEQUS,Insufficient history (243 rows)
+AETHER,Too extended above 50MA (12.9%)
 AFCONS,Not above 150MA/200MA
 AFFLE,MA alignment failed (50>150>200)
 AGARWALEYE,No fresh 50MA crossover in last 10 days
-AGL,Insufficient history (104 rows)
+AGL,Insufficient history (106 rows)
 AHLUCONT,Not above 150MA/200MA
 AIAENG,Not above 150MA/200MA
-AIIL,200MA not trending up
-AJANTPHARM,No confirmed retest yet
-AKUMS,No volume surge (1.14x)
+AIIL,No volume surge (0.41x)
+AJANTPHARM,Not above 150MA/200MA
+AKUMS,Too extended above 50MA (12.3%)
 ALIVUS,No fresh 50MA crossover in last 10 days
 ALKEM,Not above 150MA/200MA
 ALKYLAMINE,Not above 150MA/200MA
@@ -46,13 +46,13 @@ AMBER,Not above 150MA/200MA
 AMBUJACEM,Not above 150MA/200MA
 ANANDRATHI,No fresh 50MA crossover in last 10 days
 ANANTRAJ,Not above 150MA/200MA
-ANGELONE,MA alignment failed (50>150>200)
-ANTHEM,Too extended above 50MA (13.7%)
+ANGELONE,Too extended above 50MA (22.7%)
+ANTHEM,Too extended above 50MA (16.2%)
 ANUP,Not above 150MA/200MA
 ANURAS,MA alignment failed (50>150>200)
-APARINDS,Not above 150MA/200MA
+APARINDS,No confirmed retest yet
 APLAPOLLO,Not above 150MA/200MA
-APLLTD,Too extended above 50MA (18.1%)
+APLLTD,Too extended above 50MA (15.3%)
 APOLLO,No fresh 50MA crossover in last 10 days
 APOLLOHOSP,MA alignment failed (50>150>200)
 APOLLOTYRE,Not above 150MA/200MA
@@ -60,22 +60,22 @@ APTUS,Not above 150MA/200MA
 ARE&M,Not above 150MA/200MA
 ARVIND,Not above 150MA/200MA
 ARVINDFASN,Not above 150MA/200MA
-ASAHIINDIA,Too extended above 50MA (16.6%)
+ASAHIINDIA,Too extended above 50MA (14.1%)
 ASHAPURMIN,Not above 150MA/200MA
 ASHOKA,Not above 150MA/200MA
 ASHOKLEY,Not above 150MA/200MA
 ASIANPAINT,MA alignment failed (50>150>200)
-ASKAUTOLTD,No fresh 50MA crossover in last 10 days
-ASTERDM,Not above 150MA/200MA
+ASKAUTOLTD,No confirmed retest yet
+ASTERDM,MA alignment failed (50>150>200)
 ASTRAL,Not above 150MA/200MA
-ASTRAMICRO,No volume surge (0.72x)
+ASTRAMICRO,No volume surge (0.82x)
 ATGL,Not above 150MA/200MA
-ATHERENERG,Too extended above 50MA (17.0%)
+ATHERENERG,Too extended above 50MA (15.9%)
 ATLANTAELE,Not above 150MA/200MA
 ATUL,Not above 150MA/200MA
 AUBANK,Not above 150MA/200MA
 AURIONPRO,Not above 150MA/200MA
-AUROPHARMA,No fresh 50MA crossover in last 10 days
+AUROPHARMA,Too extended above 50MA (10.2%)
 AVALON,No confirmed retest yet
 AVANTIFEED,Not above 150MA/200MA
 AVL,Not above 150MA/200MA
@@ -88,11 +88,11 @@ BAJAJ-AUTO,Not above 150MA/200MA
 BAJAJELEC,Not above 150MA/200MA
 BAJAJFINSV,Not above 150MA/200MA
 BAJAJHFL,Not above 150MA/200MA
-BAJAJHLDNG,Too extended above 50MA (11.0%)
+BAJAJHLDNG,Too extended above 50MA (8.1%)
 BAJFINANCE,No fresh 50MA crossover in last 10 days
 BALAMINES,Not above 150MA/200MA
 BALKRISIND,MA alignment failed (50>150>200)
-BALRAMCHIN,No volume surge (0.76x)
+BALRAMCHIN,Price move too large for quiet accumulation (12.7%)
 BALUFORGE,No fresh 50MA crossover in last 10 days
 BANCOINDIA,MA alignment failed (50>150>200)
 BANDHANBNK,Not above 150MA/200MA
@@ -100,18 +100,18 @@ BANKBARODA,MA alignment failed (50>150>200)
 BANKINDIA,MA alignment failed (50>150>200)
 BATAINDIA,Not above 150MA/200MA
 BAYERCROP,Not above 150MA/200MA
-BBOX,Too extended above 50MA (8.0%)
+BBOX,No fresh 50MA crossover in last 10 days
 BBTC,Not above 150MA/200MA
 BDL,Not above 150MA/200MA
 BECTORFOOD,200MA not trending up
 BEL,MA alignment failed (50>150>200)
 BELRISE,No fresh 50MA crossover in last 10 days
-BEML,Too extended above 50MA (17.1%)
+BEML,Too extended above 50MA (15.2%)
 BERGEPAINT,Not above 150MA/200MA
 BHARATFORG,Not above 150MA/200MA
 BHARTIARTL,Not enough distance above 52-week low
 BHARTIHEXA,Not above 150MA/200MA
-BHEL,No volume surge (0.78x)
+BHEL,No volume surge (0.80x)
 BIKAJI,Not above 150MA/200MA
 BIOCON,Not above 150MA/200MA
 BIRLACORPN,Not above 150MA/200MA
@@ -122,7 +122,7 @@ BLUEJET,Not above 150MA/200MA
 BLUESTARCO,MA alignment failed (50>150>200)
 BLUESTONE,Not above 150MA/200MA
 BORORENEW,Not above 150MA/200MA
-BOSCHLTD,Too extended above 50MA (12.9%)
+BOSCHLTD,Too extended above 50MA (12.7%)
 BPCL,Not above 150MA/200MA
 BRIGADE,200MA not trending up
 BRITANNIA,Not above 150MA/200MA
@@ -133,7 +133,7 @@ CAMS,Not above 150MA/200MA
 CANBK,MA alignment failed (50>150>200)
 CANFINHOME,Not above 150MA/200MA
 CANHLIFE,Not above 150MA/200MA
-CAPILLARY,Insufficient history (254 rows)
+CAPILLARY,Insufficient history (256 rows)
 CAPLIPOINT,Not above 150MA/200MA
 CARBORUNIV,Not above 150MA/200MA
 CARTRADE,Not above 150MA/200MA
@@ -162,45 +162,45 @@ CLEAN,Not above 150MA/200MA
 CMSINFO,Not above 150MA/200MA
 COALINDIA,Not above 150MA/200MA
 COCHINSHIP,Not above 150MA/200MA
-COFORGE,No fresh 50MA crossover in last 10 days
-COHANCE,No fresh 50MA crossover in last 10 days
+COFORGE,Too extended above 50MA (8.2%)
+COHANCE,Too extended above 50MA (11.5%)
 COLPAL,Not above 150MA/200MA
 CONCOR,Not above 150MA/200MA
 CONCORDBIO,Not above 150MA/200MA
 COROMANDEL,Not above 150MA/200MA
-CORONA,Insufficient history (238 rows)
+CORONA,Insufficient history (240 rows)
 CPPLUS,No fresh 50MA crossover in last 10 days
-CRAFTSMAN,Too extended above 50MA (10.3%)
+CRAFTSMAN,Too extended above 50MA (10.8%)
 CRAMC,Not above 150MA/200MA
 CREDITACC,Not above 150MA/200MA
 CRISIL,Not above 150MA/200MA
 CRIZAC,Not above 150MA/200MA
 CROMPTON,Not above 150MA/200MA
 CSBBANK,Not above 150MA/200MA
-CUB,No fresh 50MA crossover in last 10 days
+CUB,Not above 150MA/200MA
 CUMMINSIND,Not above 150MA/200MA
-CUPID,Too extended above 50MA (27.7%)
-CYIENT,Too extended above 50MA (8.6%)
+CUPID,Too extended above 50MA (27.6%)
+CYIENT,Too extended above 50MA (16.9%)
 DABUR,Not above 150MA/200MA
 DALBHARAT,Not above 150MA/200MA
 DATAMATICS,Not above 150MA/200MA
 DATAPATTNS,MA alignment failed (50>150>200)
 DBL,Not above 150MA/200MA
 DBREALTY,Not above 150MA/200MA
-DCBBANK,No fresh 50MA crossover in last 10 days
+DCBBANK,No confirmed retest yet
 DCMSHRIRAM,Not above 150MA/200MA
 DEEPAKFERT,MA alignment failed (50>150>200)
 DEEPAKNTR,Not above 150MA/200MA
 DELHIVERY,MA alignment failed (50>150>200)
-DEVYANI,No volume surge (1.10x)
-DIACABS,No confirmed retest yet
-DIVISLAB,Too extended above 50MA (23.0%)
-DIXON,MA alignment failed (50>150>200)
-DLF,Too extended above 50MA (12.3%)
+DEVYANI,No confirmed retest yet
+DIACABS,ADX too low (11.8) - choppy/noisy
+DIVISLAB,Too extended above 50MA (25.2%)
+DIXON,Not above 150MA/200MA
+DLF,Too extended above 50MA (11.9%)
 DMART,Not above 150MA/200MA
 DOMS,MA alignment failed (50>150>200)
 DRREDDY,MA alignment failed (50>150>200)
-DYNAMATECH,Too extended above 50MA (12.3%)
+DYNAMATECH,Too extended above 50MA (10.8%)
 ECLERX,Not above 150MA/200MA
 EDELWEISS,Not above 150MA/200MA
 EICHERMOT,MA alignment failed (50>150>200)
@@ -213,9 +213,9 @@ ELGIEQUIP,Not above 150MA/200MA
 ELLEN,Not above 150MA/200MA
 EMAMILTD,MA alignment failed (50>150>200)
 EMBDL,Not above 150MA/200MA
-EMCURE,Too extended above 50MA (9.0%)
+EMCURE,No fresh 50MA crossover in last 10 days
 EMIL,Not above 150MA/200MA
-EMMVEE,Insufficient history (257 rows)
+EMMVEE,Insufficient history (259 rows)
 ENDURANCE,Not above 150MA/200MA
 ENGINERSIN,No fresh 50MA crossover in last 10 days
 ENRIN,MA alignment failed (50>150>200)
@@ -224,7 +224,7 @@ EPL,Not above 150MA/200MA
 EQUITASBNK,Not above 150MA/200MA
 ERIS,Not above 150MA/200MA
 ESCORTS,Not above 150MA/200MA
-ETERNAL,Too extended above 50MA (9.2%)
+ETERNAL,Too extended above 50MA (8.0%)
 ETHOSLTD,No fresh 50MA crossover in last 10 days
 EUREKAFORB,Not above 150MA/200MA
 EXIDEIND,Not above 150MA/200MA
@@ -236,23 +236,23 @@ FINCABLES,No confirmed retest yet
 FINPIPE,Not above 150MA/200MA
 FIRSTCRY,Not above 150MA/200MA
 FIVESTAR,Not above 150MA/200MA
-FLUOROCHEM,No fresh 50MA crossover in last 10 days
+FLUOROCHEM,Too extended above 50MA (13.0%)
 FORCEMOT,MA alignment failed (50>150>200)
 FORTIS,Not above 150MA/200MA
 FSL,200MA not trending up
 GABRIEL,No fresh 50MA crossover in last 10 days
 GAEL,Not above 150MA/200MA
-GAIL,No fresh 50MA crossover in last 10 days
+GAIL,Too extended above 50MA (8.3%)
 GALLANTT,Not above 150MA/200MA
-GESHIP,Too extended above 50MA (9.6%)
+GESHIP,Too extended above 50MA (10.4%)
 GHCL,Not above 150MA/200MA
 GICRE,Not above 150MA/200MA
 GILLETTE,Not above 150MA/200MA
-GLAND,Too extended above 50MA (10.6%)
-GLAXO,Too extended above 50MA (8.6%)
-GLENMARK,Too extended above 50MA (18.7%)
+GLAND,Too extended above 50MA (9.8%)
+GLAXO,Too extended above 50MA (9.5%)
+GLENMARK,Too extended above 50MA (21.9%)
 GMDCLTD,Not above 150MA/200MA
-GMMPFAUDLR,Too extended above 50MA (15.5%)
+GMMPFAUDLR,Too extended above 50MA (9.9%)
 GMRAIRPORT,Not above 150MA/200MA
 GMRP&UI,Not above 150MA/200MA
 GNFC,Not above 150MA/200MA
@@ -261,22 +261,22 @@ GODIGIT,Not above 150MA/200MA
 GODREJAGRO,Not enough distance above 52-week low
 GODREJCP,Not above 150MA/200MA
 GODREJIND,Not above 150MA/200MA
-GODREJPROP,MA alignment failed (50>150>200)
+GODREJPROP,Not above 150MA/200MA
 GOKEX,MA alignment failed (50>150>200)
 GOKULAGRO,Not above 150MA/200MA
 GPIL,Not above 150MA/200MA
-GPPL,No fresh 50MA crossover in last 10 days
-GRANULES,No confirmed retest yet
-GRAPHITE,No volume surge (0.59x)
-GRASIM,MA alignment failed (50>150>200)
+GPPL,Not enough distance above 52-week low
+GRANULES,Price hasn't recovered above its retest low yet
+GRAPHITE,No volume surge (0.72x)
+GRASIM,Not above 150MA/200MA
 GRAVITA,Not above 150MA/200MA
-GREAVESCOT,Too extended above 50MA (51.6%)
-GROWW,Too extended above 50MA (11.7%)
+GREAVESCOT,Too extended above 50MA (47.3%)
+GROWW,Too extended above 50MA (18.1%)
 GRSE,Not above 150MA/200MA
 GRWRHITECH,No fresh 50MA crossover in last 10 days
 GSFC,Not above 150MA/200MA
 GVT&D,Not above 150MA/200MA
-HAL,Too extended above 50MA (12.3%)
+HAL,Too extended above 50MA (11.5%)
 HAPPSTMNDS,Not above 150MA/200MA
 HAVELLS,Not above 150MA/200MA
 HBLENGINE,Not above 150MA/200MA
@@ -286,8 +286,8 @@ HCLTECH,MA alignment failed (50>150>200)
 HDBFS,Not above 150MA/200MA
 HDFCAMC,MA alignment failed (50>150>200)
 HDFCBANK,MA alignment failed (50>150>200)
-HDFCLIFE,MA alignment failed (50>150>200)
-HEG,Insufficient history (93 rows)
+HDFCLIFE,Not above 150MA/200MA
+HEG,Insufficient history (95 rows)
 HEMIPROP,Not above 150MA/200MA
 HERITGFOOD,200MA not trending up
 HEROMOTOCO,MA alignment failed (50>150>200)
@@ -300,46 +300,46 @@ HINDPETRO,MA alignment failed (50>150>200)
 HINDUNILVR,MA alignment failed (50>150>200)
 HINDZINC,Not above 150MA/200MA
 HOMEFIRST,Not above 150MA/200MA
-HONASA,Too extended above 50MA (13.0%)
+HONASA,Too extended above 50MA (15.6%)
 HONAUT,Not above 150MA/200MA
 HSCL,Not above 150MA/200MA
 HUDCO,Not above 150MA/200MA
 HYUNDAI,Not above 150MA/200MA
-ICICIAMC,Insufficient history (234 rows)
+ICICIAMC,Insufficient history (236 rows)
 ICICIBANK,Too extended above 50MA (13.9%)
 ICICIGI,Not above 150MA/200MA
-ICICIPRULI,Insufficient history (93 rows)
-ICIL,Too extended above 50MA (35.7%)
+ICICIPRULI,Insufficient history (95 rows)
+ICIL,Too extended above 50MA (36.3%)
 IDBI,Not above 150MA/200MA
 IDEA,Not above 150MA/200MA
-IDFCFIRSTB,200MA not trending up
+IDFCFIRSTB,No fresh 50MA crossover in last 10 days
 IEX,Not above 150MA/200MA
 IFBIND,Not above 150MA/200MA
 IFCI,Not above 150MA/200MA
-IGIL,Too extended above 50MA (31.0%)
+IGIL,Too extended above 50MA (30.3%)
 IGL,Not above 150MA/200MA
 IIFL,Not above 150MA/200MA
 IIFLCAPS,Retest broke below the 50MA - failed support
 IKS,Not above 150MA/200MA
 IMFA,Not above 150MA/200MA
-INDGN,Too extended above 50MA (9.1%)
-INDHOTEL,Too extended above 50MA (14.3%)
+INDGN,Too extended above 50MA (10.2%)
+INDHOTEL,Too extended above 50MA (11.5%)
 INDIACEM,Not above 150MA/200MA
 INDIAGLYCO,Not above 150MA/200MA
 INDIAMART,Not above 150MA/200MA
 INDIANB,MA alignment failed (50>150>200)
 INDIASHLTR,Not above 150MA/200MA
-INDIGO,No fresh 50MA crossover in last 10 days
-INDIGOPNTS,Not above 150MA/200MA
+INDIGO,Too extended above 50MA (8.5%)
+INDIGOPNTS,MA alignment failed (50>150>200)
 INDUSINDBK,Not above 150MA/200MA
 INDUSTOWER,Not above 150MA/200MA
 INFY,MA alignment failed (50>150>200)
 INOXGREEN,Not above 150MA/200MA
-INOXINDIA,Too extended above 50MA (9.4%)
+INOXINDIA,Too extended above 50MA (13.3%)
 INOXWIND,Not above 150MA/200MA
 INTELLECT,Not above 150MA/200MA
 IOB,Not above 150MA/200MA
-IOC,Not above 150MA/200MA
+IOC,MA alignment failed (50>150>200)
 IONEXCHANG,Not above 150MA/200MA
 IPCALAB,No confirmed retest yet
 IRB,Not above 150MA/200MA
@@ -348,20 +348,20 @@ IRCTC,Not above 150MA/200MA
 IREDA,MA alignment failed (50>150>200)
 IRFC,Not above 150MA/200MA
 ITC,MA alignment failed (50>150>200)
-ITCHOTELS,200MA not trending up
+ITCHOTELS,Too extended above 50MA (16.5%)
 ITI,Not above 150MA/200MA
 IXIGO,Not above 150MA/200MA
 J&KBANK,MA alignment failed (50>150>200)
 JAIBALAJI,Not above 150MA/200MA
 JAINREC,Not above 150MA/200MA
 JAMNAAUTO,Not above 150MA/200MA
-JAYNECOIND,Not above 150MA/200MA
+JAYNECOIND,MA alignment failed (50>150>200)
 JBCHEPHARM,Insufficient history (1 rows)
 JBMA,Not above 150MA/200MA
 JINDALSAW,Not above 150MA/200MA
 JINDALSTEL,Not above 150MA/200MA
 JIOFIN,Not above 150MA/200MA
-JKCEMENT,MA alignment failed (50>150>200)
+JKCEMENT,Not above 150MA/200MA
 JKLAKSHMI,Not above 150MA/200MA
 JKPAPER,Not above 150MA/200MA
 JKTYRE,Not above 150MA/200MA
@@ -374,7 +374,7 @@ JSLL,Not above 150MA/200MA
 JSWCEMENT,MA alignment failed (50>150>200)
 JSWDULUX,Not above 150MA/200MA
 JSWENERGY,Not above 150MA/200MA
-JSWINFRA,No volume surge (0.72x)
+JSWINFRA,No fresh 50MA crossover in last 10 days
 JSWSTEEL,Not enough distance above 52-week low
 JUBLFOOD,Not above 150MA/200MA
 JUBLINGREA,Not above 150MA/200MA
@@ -382,11 +382,11 @@ JUBLPHARMA,Not above 150MA/200MA
 JUSTDIAL,200MA not trending up
 JWL,Not above 150MA/200MA
 JYOTHYLAB,Not above 150MA/200MA
-JYOTICNC,Too extended above 50MA (9.9%)
-KAJARIACER,No volume surge (0.66x)
-KALYANKJIL,Too extended above 50MA (21.1%)
+JYOTICNC,Too extended above 50MA (9.1%)
+KAJARIACER,No fresh 50MA crossover in last 10 days
+KALYANKJIL,Too extended above 50MA (14.6%)
 KANSAINER,Not above 150MA/200MA
-KARURVYSYA,No fresh 50MA crossover in last 10 days
+KARURVYSYA,No confirmed retest yet
 KAYNES,Not above 150MA/200MA
 KEC,Not above 150MA/200MA
 KEI,Not above 150MA/200MA
@@ -397,7 +397,7 @@ KIRLOSENG,Not above 150MA/200MA
 KIRLPNU,Not above 150MA/200MA
 KITEX,MA alignment failed (50>150>200)
 KNRCON,Not above 150MA/200MA
-KOTAKBANK,Too extended above 50MA (13.7%)
+KOTAKBANK,Too extended above 50MA (15.0%)
 KPIGREEN,Not above 150MA/200MA
 KPIL,Not above 150MA/200MA
 KPITTECH,Not above 150MA/200MA
@@ -409,59 +409,59 @@ KSCL,Not above 150MA/200MA
 KTKBANK,No confirmed retest yet
 LALPATHLAB,No fresh 50MA crossover in last 10 days
 LATENTVIEW,Not above 150MA/200MA
-LAURUSLABS,Too extended above 50MA (17.1%)
+LAURUSLABS,Too extended above 50MA (16.8%)
 LEMONTREE,MA alignment failed (50>150>200)
 LENSKART,No fresh 50MA crossover in last 10 days
-LGEINDIA,ADX too low (21.0) - choppy/noisy
-LICHSGFIN,Too extended above 50MA (9.3%)
-LICI,MA alignment failed (50>150>200)
+LGEINDIA,No fresh 50MA crossover in last 10 days
+LICHSGFIN,Too extended above 50MA (9.4%)
+LICI,Not above 150MA/200MA
 LINDEINDIA,Not above 150MA/200MA
 LLOYDSENGG,Not above 150MA/200MA
 LLOYDSENT,Not above 150MA/200MA
 LLOYDSME,Not above 150MA/200MA
-LODHA,Too extended above 50MA (10.6%)
-LOTUSDEV,No confirmed retest yet
+LODHA,Too extended above 50MA (9.8%)
+LOTUSDEV,No volume surge (0.63x)
 LT,MA alignment failed (50>150>200)
 LTF,Not above 150MA/200MA
 LTFOODS,Not above 150MA/200MA
-LTM,Not above 150MA/200MA
-LTTS,Too extended above 50MA (14.2%)
-LUMAXTECH,Too extended above 50MA (14.9%)
+LTM,MA alignment failed (50>150>200)
+LTTS,Too extended above 50MA (12.4%)
+LUMAXTECH,Too extended above 50MA (11.1%)
 LUPIN,Not above 150MA/200MA
 LXCHEM,Not above 150MA/200MA
 M&M,MA alignment failed (50>150>200)
 M&MFIN,Not above 150MA/200MA
-MAHABANK,Too extended above 50MA (16.1%)
+MAHABANK,Too extended above 50MA (15.7%)
 MAHSCOOTER,MA alignment failed (50>150>200)
 MAHSEAMLES,Not above 150MA/200MA
 MANAPPURAM,Not above 150MA/200MA
-MANKIND,Too extended above 50MA (8.8%)
+MANKIND,Too extended above 50MA (9.2%)
 MANORAMA,No confirmed retest yet
 MANYAVAR,200MA not trending up
 MAPMYINDIA,Not above 150MA/200MA
-MARICO,Too extended above 50MA (10.0%)
-MARKSANS,Not above 150MA/200MA
+MARICO,Too extended above 50MA (9.9%)
+MARKSANS,No confirmed retest yet
 MARUTI,MA alignment failed (50>150>200)
 MASTEK,Not above 150MA/200MA
 MAXHEALTH,MA alignment failed (50>150>200)
 MAZDOCK,Not above 150MA/200MA
-MCX,Too extended above 50MA (15.2%)
+MCX,Too extended above 50MA (19.4%)
 MEDANTA,No fresh 50MA crossover in last 10 days
 MEDPLUS,Not above 150MA/200MA
-MEESHO,Insufficient history (241 rows)
-METROPOLIS,Too extended above 50MA (9.9%)
+MEESHO,Insufficient history (243 rows)
+METROPOLIS,Too extended above 50MA (10.6%)
 MFSL,Not above 150MA/200MA
 MGL,Not above 150MA/200MA
 MIDHANI,Not above 150MA/200MA
 MINDACORP,No fresh 50MA crossover in last 10 days
 MMTC,Not above 150MA/200MA
 MOIL,Not above 150MA/200MA
-MOTHERSON,No volume surge (1.24x)
-MOTILALOFS,Too extended above 50MA (13.1%)
+MOTHERSON,No fresh 50MA crossover in last 10 days
+MOTILALOFS,Too extended above 50MA (14.1%)
 MPHASIS,200MA not trending up
-MRF,MA alignment failed (50>150>200)
+MRF,Not above 150MA/200MA
 MRPL,Not above 150MA/200MA
-MSTCLTD,No volume surge (0.82x)
+MSTCLTD,No confirmed retest yet
 MSUMI,MA alignment failed (50>150>200)
 MTARTECH,MA alignment failed (50>150>200)
 MUTHOOTFIN,Not above 150MA/200MA
@@ -470,16 +470,16 @@ NATCOPHARM,Not above 150MA/200MA
 NATIONALUM,Not above 150MA/200MA
 NAUKRI,200MA not trending up
 NAVA,Not above 150MA/200MA
-NAVINFLUOR,Too extended above 50MA (22.2%)
+NAVINFLUOR,Too extended above 50MA (18.7%)
 NAZARA,No confirmed retest yet
 NBCC,Not above 150MA/200MA
 NCC,Not above 150MA/200MA
-NEOGEN,Too extended above 50MA (19.1%)
+NEOGEN,Too extended above 50MA (14.9%)
 NESCO,MA alignment failed (50>150>200)
 NESTLEIND,Not above 150MA/200MA
 NETWEB,Not above 150MA/200MA
 NETWORK18,Not above 150MA/200MA
-NEULANDLAB,No volume surge (0.63x)
+NEULANDLAB,No volume surge (0.67x)
 NEWGEN,Not above 150MA/200MA
 NFL,Not above 150MA/200MA
 NH,MA alignment failed (50>150>200)
@@ -507,51 +507,51 @@ ORKLAINDIA,Not above 150MA/200MA
 OSWALPUMPS,Not above 150MA/200MA
 PAGEIND,Not above 150MA/200MA
 PARADEEP,Not above 150MA/200MA
-PARAS,Too extended above 50MA (10.6%)
-PARKHOSPS,Insufficient history (236 rows)
+PARAS,Too extended above 50MA (18.6%)
+PARKHOSPS,Insufficient history (238 rows)
 PATANJALI,Not above 150MA/200MA
-PAYTM,Price move too large for quiet accumulation (-7.6%)
+PAYTM,No volume surge (1.02x)
 PCBL,Not above 150MA/200MA
 PCJEWELLER,No confirmed retest yet
 PERSISTENT,200MA not trending up
-PETRONET,Too extended above 50MA (10.5%)
+PETRONET,Too extended above 50MA (14.2%)
 PFC,Not above 150MA/200MA
 PFIZER,Not above 150MA/200MA
 PFOCUS,Not above 150MA/200MA
 PGEL,MA alignment failed (50>150>200)
-PGIL,Too extended above 50MA (17.3%)
-PHOENIXLTD,Too extended above 50MA (10.9%)
+PGIL,Too extended above 50MA (14.1%)
+PHOENIXLTD,Too extended above 50MA (10.1%)
 PICCADIL,Not above 150MA/200MA
 PIDILITIND,MA alignment failed (50>150>200)
 PIIND,Not above 150MA/200MA
-PINELABS,Insufficient history (259 rows)
+PINELABS,MA alignment failed (50>150>200)
 PIRAMALFIN,Not above 150MA/200MA
-PNB,Too extended above 50MA (17.6%)
-PNBHOUSING,No volume surge (0.75x)
+PNB,Too extended above 50MA (15.9%)
+PNBHOUSING,No confirmed retest yet
 PNCINFRA,Not above 150MA/200MA
 PNGJL,Not above 150MA/200MA
 POLICYBZR,Not above 150MA/200MA
 POLYCAB,Not above 150MA/200MA
 POLYMED,Not above 150MA/200MA
-POONAWALLA,Too extended above 50MA (8.2%)
+POONAWALLA,No fresh 50MA crossover in last 10 days
 POWERGRID,Not above 150MA/200MA
 POWERINDIA,Not above 150MA/200MA
-POWERMECH,Not above 150MA/200MA
-PPLPHARMA,Too extended above 50MA (12.8%)
+POWERMECH,MA alignment failed (50>150>200)
+PPLPHARMA,Too extended above 50MA (12.7%)
 PRAJIND,Not above 150MA/200MA
 PREMIERENE,Not above 150MA/200MA
-PRESTIGE,Too extended above 50MA (15.8%)
+PRESTIGE,Too extended above 50MA (16.0%)
 PRICOLLTD,Not above 150MA/200MA
 PRIVISCL,No fresh 50MA crossover in last 10 days
 PRSMJOHNSN,Not above 150MA/200MA
 PRUDENT,Not above 150MA/200MA
 PTC,Not above 150MA/200MA
-PTCIL,Too extended above 50MA (10.2%)
+PTCIL,Too extended above 50MA (14.1%)
 PURVA,Not above 150MA/200MA
-PVRINOX,Too extended above 50MA (13.8%)
-PWL,Insufficient history (257 rows)
-QPOWER,Too extended above 50MA (9.8%)
-QUESS,No confirmed retest yet
+PVRINOX,Too extended above 50MA (13.5%)
+PWL,Insufficient history (259 rows)
+QPOWER,Too extended above 50MA (13.8%)
+QUESS,No volume surge (0.48x)
 RADICO,No fresh 50MA crossover in last 10 days
 RAILTEL,Not above 150MA/200MA
 RAIN,Not above 150MA/200MA
@@ -562,10 +562,10 @@ RATEGAIN,Not above 150MA/200MA
 RATNAMANI,Not above 150MA/200MA
 RAYMONDLSL,Not above 150MA/200MA
 RBA,No confirmed retest yet
-RBLBANK,No volume surge (0.70x)
+RBLBANK,No fresh 50MA crossover in last 10 days
 RCF,Not above 150MA/200MA
 RECLTD,Not above 150MA/200MA
-REDINGTON,No confirmed retest yet
+REDINGTON,Not above 150MA/200MA
 REDTAPE,Not above 150MA/200MA
 REFEX,Not above 150MA/200MA
 RELAXO,Not above 150MA/200MA
@@ -574,27 +574,27 @@ RELIGARE,Not above 150MA/200MA
 RENUKA,Not above 150MA/200MA
 RHIM,Not above 150MA/200MA
 RITES,Not above 150MA/200MA
-RKFORGE,Too extended above 50MA (12.8%)
+RKFORGE,Too extended above 50MA (12.1%)
 ROUTE,Not above 150MA/200MA
 RPOWER,Not above 150MA/200MA
 RRKABEL,Not above 150MA/200MA
 RTNINDIA,Not above 150MA/200MA
 RTNPOWER,Not above 150MA/200MA
-RUBICON,Too extended above 50MA (19.7%)
+RUBICON,Too extended above 50MA (19.6%)
 RVNL,Not above 150MA/200MA
 SAATVIKGL,Not above 150MA/200MA
 SAFARI,MA alignment failed (50>150>200)
 SAGILITY,200MA not trending up
 SAIL,Not above 150MA/200MA
-SAILIFE,Too extended above 50MA (15.9%)
+SAILIFE,Too extended above 50MA (14.4%)
 SAMHI,Not above 150MA/200MA
 SAMMAANCAP,Not above 150MA/200MA
 SANDUMA,Not above 150MA/200MA
 SANOFICONR,Not above 150MA/200MA
-SANSERA,Too extended above 50MA (13.2%)
-SAPPHIRE,No volume surge (0.78x)
+SANSERA,Too extended above 50MA (14.5%)
+SAPPHIRE,No confirmed retest yet
 SARDAEN,Not above 150MA/200MA
-SAREGAMA,Too extended above 50MA (8.5%)
+SAREGAMA,Too extended above 50MA (9.5%)
 SBFC,Not above 150MA/200MA
 SBICARD,Not above 150MA/200MA
 SBILIFE,MA alignment failed (50>150>200)
@@ -604,41 +604,41 @@ SCHNEIDER,Not above 150MA/200MA
 SCI,Not above 150MA/200MA
 SENCO,Not above 150MA/200MA
 SFL,Not above 150MA/200MA
-SHAILY,Retest broke below the 50MA - failed support
+SHAILY,Too extended above 50MA (10.4%)
 SHAKTIPUMP,Not above 150MA/200MA
 SHARDACROP,Not above 150MA/200MA
 SHAREINDIA,No confirmed retest yet
 SHILPAMED,No confirmed retest yet
-SHREECEM,MA alignment failed (50>150>200)
+SHREECEM,Not above 150MA/200MA
 SHRIPISTON,No confirmed retest yet
 SHRIRAMFIN,Not above 150MA/200MA
-SHYAMMETL,Too extended above 50MA (14.2%)
-SIEMENS,MA alignment failed (50>150>200)
+SHYAMMETL,Too extended above 50MA (11.9%)
+SIEMENS,Not above 150MA/200MA
 SIGNATURE,MA alignment failed (50>150>200)
 SJVN,Not above 150MA/200MA
 SKFINDIA,Not above 150MA/200MA
-SKFINDUS,Insufficient history (242 rows)
+SKFINDUS,Insufficient history (244 rows)
 SKIPPER,Not above 150MA/200MA
-SKYGOLD,No volume surge (0.78x)
+SKYGOLD,No confirmed retest yet
 SMARTWORKS,No confirmed retest yet
 SMLMAH,Not above 150MA/200MA
-SOBHA,MA alignment failed (50>150>200)
+SOBHA,Not above 150MA/200MA
 SOLARINDS,Retest broke below the 50MA - failed support
-SONACOMS,Too extended above 50MA (10.4%)
+SONACOMS,Too extended above 50MA (11.8%)
 SONATSOFTW,Not above 150MA/200MA
-SOUTHBANK,Too extended above 50MA (8.5%)
+SOUTHBANK,No fresh 50MA crossover in last 10 days
 SPARC,Not above 150MA/200MA
 SPLPETRO,Not above 150MA/200MA
 SRF,MA alignment failed (50>150>200)
 STAR,Not above 150MA/200MA
 STARCEMENT,Not above 150MA/200MA
 STARHEALTH,MA alignment failed (50>150>200)
-STLTECH,No confirmed retest yet
+STLTECH,Not above 150MA/200MA
 STYL,Not above 150MA/200MA
 STYRENIX,Not above 150MA/200MA
 SUBROS,Not above 150MA/200MA
 SUDARSCHEM,No confirmed retest yet
-SUDEEPPHRM,Insufficient history (249 rows)
+SUDEEPPHRM,Insufficient history (251 rows)
 SUMICHEM,Not above 150MA/200MA
 SUNDARMFIN,Not above 150MA/200MA
 SUNPHARMA,MA alignment failed (50>150>200)
@@ -653,11 +653,11 @@ SWIGGY,Not above 150MA/200MA
 SWSOLAR,Not above 150MA/200MA
 SYNGENE,MA alignment failed (50>150>200)
 SYRMA,Retest broke below the 50MA - failed support
-TANLA,Too extended above 50MA (13.3%)
+TANLA,Too extended above 50MA (8.9%)
 TARC,MA alignment failed (50>150>200)
 TARIL,Not above 150MA/200MA
-TATACAP,MA alignment failed (50>150>200)
-TATACHEM,Not above 150MA/200MA
+TATACAP,Not above 150MA/200MA
+TATACHEM,MA alignment failed (50>150>200)
 TATACOMM,Not above 150MA/200MA
 TATACONSUM,MA alignment failed (50>150>200)
 TATAELXSI,Not above 150MA/200MA
@@ -665,17 +665,17 @@ TATAINVEST,Not above 150MA/200MA
 TATAPOWER,Not above 150MA/200MA
 TATASTEEL,Not above 150MA/200MA
 TATATECH,Not above 150MA/200MA
-TBOTEK,No confirmed retest yet
+TBOTEK,Not above 150MA/200MA
 TCS,MA alignment failed (50>150>200)
-TDPOWERSYS,Not above 150MA/200MA
+TDPOWERSYS,No confirmed retest yet
 TECHM,No fresh 50MA crossover in last 10 days
 TECHNOE,Not above 150MA/200MA
 TEGA,Not above 150MA/200MA
 TEJASNET,Not above 150MA/200MA
-TENNIND,Insufficient history (256 rows)
+TENNIND,Insufficient history (258 rows)
 TEXRAIL,200MA not trending up
 THANGAMAYL,Not above 150MA/200MA
-THELEELA,Too extended above 50MA (15.1%)
+THELEELA,Too extended above 50MA (9.7%)
 THERMAX,Not above 150MA/200MA
 THOMASCOOK,200MA not trending up
 THYROCARE,Not above 150MA/200MA
@@ -683,47 +683,47 @@ TI,No fresh 50MA crossover in last 10 days
 TIINDIA,Not above 150MA/200MA
 TIMETECHNO,MA alignment failed (50>150>200)
 TIMKEN,Not above 150MA/200MA
-TIPSMUSIC,No fresh 50MA crossover in last 10 days
+TIPSMUSIC,Too extended above 50MA (10.3%)
 TITAGARH,Not above 150MA/200MA
-TITAN,Not enough distance above 52-week low
-TMB,No confirmed retest yet
-TMCV,Not above 150MA/200MA
+TITAN,Not above 150MA/200MA
+TMB,Not above 150MA/200MA
+TMCV,MA alignment failed (50>150>200)
 TMPV,Not above 150MA/200MA
-TORNTPHARM,Price move too large for quiet accumulation (10.1%)
+TORNTPHARM,ADX too high (32.9) - trend already mature
 TORNTPOWER,Not above 150MA/200MA
 TRANSRAILL,Not above 150MA/200MA
 TRAVELFOOD,Not above 150MA/200MA
-TRENT,Too extended above 50MA (16.0%)
+TRENT,Too extended above 50MA (11.9%)
 TRIDENT,Not above 150MA/200MA
 TRITURBINE,Not above 150MA/200MA
 TRIVENI,Not above 150MA/200MA
 TSFINV,MA alignment failed (50>150>200)
 TTML,Not above 150MA/200MA
 TVSMOTOR,No fresh 50MA crossover in last 10 days
-TVSSCS,MA alignment failed (50>150>200)
+TVSSCS,Not above 150MA/200MA
 UBL,Not above 150MA/200MA
 UCOBANK,Not above 150MA/200MA
 UJJIVANSFB,Not above 150MA/200MA
 ULTRACEMCO,MA alignment failed (50>150>200)
 UNIONBANK,MA alignment failed (50>150>200)
 UNITDSPR,Not enough distance above 52-week low
-UNOMINDA,Too extended above 50MA (13.3%)
+UNOMINDA,Too extended above 50MA (15.1%)
 UPL,Not above 150MA/200MA
-URBANCO,Too extended above 50MA (14.3%)
+URBANCO,Too extended above 50MA (21.1%)
 USHAMART,Not above 150MA/200MA
 UTIAMC,Not above 150MA/200MA
-UTLSOLAR,Insufficient history (255 rows)
+UTLSOLAR,Insufficient history (257 rows)
 V2RETAIL,Not above 150MA/200MA
 VAIBHAVGBL,Not above 150MA/200MA
-VARROC,No confirmed retest yet
+VARROC,No volume surge (0.52x)
 VBL,Not above 150MA/200MA
 VEDL,Not above 150MA/200MA
 VGUARD,Not above 150MA/200MA
-VIJAYA,No fresh 50MA crossover in last 10 days
+VIJAYA,Too extended above 50MA (10.7%)
 VIKRAMSOLR,Not above 150MA/200MA
 VIPIND,Not above 150MA/200MA
 VIYASH,Not above 150MA/200MA
-VMART,No volume surge (0.89x)
+VMART,No volume surge (0.81x)
 VMM,Not above 150MA/200MA
 VOLTAMP,Not above 150MA/200MA
 VOLTAS,Not above 150MA/200MA
@@ -731,22 +731,22 @@ VTL,Not above 150MA/200MA
 WAAREEENER,Not above 150MA/200MA
 WAAREERTL,Not above 150MA/200MA
 WABAG,Not above 150MA/200MA
-WAKEFIT,Insufficient history (237 rows)
+WAKEFIT,Insufficient history (239 rows)
 WEBELSOLAR,Not above 150MA/200MA
 WELCORP,No confirmed retest yet
-WELENT,No volume surge (0.46x)
-WELSPUNLIV,Too extended above 50MA (20.7%)
+WELENT,No confirmed retest yet
+WELSPUNLIV,Too extended above 50MA (17.3%)
 WESTLIFE,No fresh 50MA crossover in last 10 days
-WEWORK,No volume surge (0.73x)
+WEWORK,No volume surge (0.77x)
 WHIRLPOOL,Not above 150MA/200MA
 WIPRO,MA alignment failed (50>150>200)
-WOCKPHARMA,Too extended above 50MA (15.7%)
-YATHARTH,No fresh 50MA crossover in last 10 days
+WOCKPHARMA,Too extended above 50MA (16.0%)
+YATHARTH,Too extended above 50MA (10.3%)
 YESBANK,Not above 150MA/200MA
 ZAGGLE,Not above 150MA/200MA
 ZEEL,Not above 150MA/200MA
 ZENSARTECH,MA alignment failed (50>150>200)
 ZENTEC,MA alignment failed (50>150>200)
 ZFCVINDIA,Not above 150MA/200MA
-ZYDUSLIFE,No volume surge (0.79x)
+ZYDUSLIFE,No volume surge (0.78x)
 ZYDUSWELL,Not above 150MA/200MA
